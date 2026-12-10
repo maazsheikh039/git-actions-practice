@@ -1,0 +1,13 @@
+name: aaisa hi file banae 
+on: push
+jobs:
+  my-job:
+    runs-on: ubuntu:latest
+
+    steps:
+      - name: first step
+        run: actions/check@v4
+      - name: Second step
+        run: test -f index.html
+      - name: third step
+        run: node --check -f script.js
